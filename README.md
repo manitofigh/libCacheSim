@@ -282,6 +282,13 @@ If you need to add a new trace type or a new algorithm, please see [here](/doc/a
 
 We encourage the users to check [deepWiki](https://deepwiki.com/1a1a11a/libCacheSim) for a more detailed documentation.
 
+### Documentation site (MkDocs)
+To build and preview the docs locally:
+```bash
+pip install -r doc/requirements.txt
+mkdocs serve
+```
+
 ---
 ## Python package
 
